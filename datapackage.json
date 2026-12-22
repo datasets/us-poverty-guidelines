@@ -1,0 +1,567 @@
+{
+  "name": "us-poverty-guidelines",
+  "title": "US Federal Poverty Level Guidelines since 1965",
+  "description": "A full-time job at the US federal minimum wage pays about $15,000 a year, about $900 less than the 2026 poverty guideline for one person; until 2025 it had always paid more. Federal poverty guidelines by household size every year since 1965, for the 48 states, Alaska and Hawaii.",
+  "keywords": [
+    "federal poverty level 2026",
+    "federal poverty guidelines",
+    "fpl chart by household size",
+    "poverty line for a family of 4",
+    "federal poverty level by year",
+    "poverty guidelines alaska hawaii",
+    "minimum wage vs poverty line"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US federal government work, public domain in the US",
+      "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Department of Health and Human Services (ASPE): Historical Poverty Guidelines",
+      "path": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines"
+    },
+    {
+      "title": "US Department of Labor: History of Federal Minimum Wage Rates Under the Fair Labor Standards Act",
+      "path": "https://www.dol.gov/agencies/whd/minimum-wage/history/chart"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 420,
+    "gate": {
+      "resources": {
+        "poverty-guidelines": {
+          "key": [
+            "year",
+            "area",
+            "farm_status",
+            "household_size"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0,
+          "minRows": 1736
+        },
+        "minimum-wage-comparison": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0,
+          "minRows": 61
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "poverty-guidelines",
+      "path": "data/poverty-guidelines.csv",
+      "title": "Federal poverty guidelines by year, area and household size",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "area",
+          "farm_status",
+          "household_size"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the guideline is for, as labelled by HHS. There was no 1966 guideline."
+          },
+          {
+            "name": "published",
+            "type": "yearmonth",
+            "description": "Month the guideline was issued, as listed by HHS (year-month). Early guidelines sometimes reached the Federal Register weeks or months later, and the 1971 guidelines are listed as January 1972 for most areas."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Where the guideline applies: 48 states and DC, Alaska, or Hawaii (Alaska and Hawaii have their own from 1970)."
+          },
+          {
+            "name": "farm_status",
+            "type": "string",
+            "description": "nonfarm or farm. Farm households had lower guidelines until 1982; from 1983 the nonfarm rows apply to everyone."
+          },
+          {
+            "name": "household_size",
+            "type": "integer",
+            "description": "Number of people in the household, 1 to 8."
+          },
+          {
+            "name": "guideline_usd",
+            "type": "integer",
+            "description": "Poverty guideline: yearly income in US dollars of the time, not adjusted for inflation."
+          },
+          {
+            "name": "extra_person_usd",
+            "type": "integer",
+            "description": "Dollars to add for each person beyond eight."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Correction or oddity affecting this row; blank for most rows."
+          }
+        ]
+      }
+    },
+    {
+      "name": "minimum-wage-comparison",
+      "path": "data/minimum-wage-comparison.csv",
+      "title": "Full-time pay at the federal minimum wage next to the poverty guidelines (48 states)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year (no 1966, because there was no guideline)."
+          },
+          {
+            "name": "guideline_1_person_usd",
+            "type": "integer",
+            "description": "Poverty guideline for one person, 48 states and DC, dollars a year."
+          },
+          {
+            "name": "guideline_4_person_usd",
+            "type": "integer",
+            "description": "Poverty guideline for four people, 48 states and DC, dollars a year."
+          },
+          {
+            "name": "min_wage_1_january_usd",
+            "type": "number",
+            "description": "Federal minimum wage in force on 1 January, dollars an hour, for workers covered since the 1938 Act."
+          },
+          {
+            "name": "min_wage_31_december_usd",
+            "type": "number",
+            "description": "Federal minimum wage in force on 31 December, dollars an hour (for the current year, the latest rate)."
+          },
+          {
+            "name": "min_wage_average_usd",
+            "type": "number",
+            "description": "Average federal minimum wage over the year, dollars an hour, counting each rate for the days it was in force. Calculated by DataHub."
+          },
+          {
+            "name": "full_time_pay_usd",
+            "type": "integer",
+            "description": "Pay before tax for 2,080 hours (40 a week for 52 weeks) at the year's average minimum wage, dollars. Calculated by DataHub."
+          },
+          {
+            "name": "pay_pct_of_1_person_guideline",
+            "type": "number",
+            "description": "Full-time minimum-wage pay as a percentage of the guideline for one person. Calculated by DataHub."
+          },
+          {
+            "name": "pay_pct_of_4_person_guideline",
+            "type": "number",
+            "description": "Full-time minimum-wage pay as a percentage of the guideline for four people. Calculated by DataHub."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "pay-vs-guideline",
+      "title": "Full-time minimum-wage pay fell from 206% of the one-person poverty guideline in 1968 to 94% in 2026",
+      "description": "A year of full-time work (2,080 hours) at the federal minimum wage, as a share of the poverty guideline for one person in the 48 states. It went below 100% for the first time in 2025.",
+      "resources": [
+        "minimum-wage-comparison"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "right": 60,
+          "left": 5,
+          "top": 5,
+          "bottom": 5
+        },
+        "autosize": {
+          "type": "fit-x",
+          "contains": "padding"
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "100 * toNumber(datum.full_time_pay_usd) / toNumber(datum.guideline_1_person_usd)",
+            "as": "pct"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "pct",
+                "as": "peak"
+              },
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1965,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Full-time minimum-wage pay, % of guideline for one person"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    220
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "pct",
+                  "title": "Pay as % of guideline",
+                  "format": ".0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                5,
+                4
+              ],
+              "strokeWidth": 1.5
+            },
+            "encoding": {
+              "y": {
+                "datum": 100
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "top",
+              "dy": 6,
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#5b6270"
+            },
+            "encoding": {
+              "x": {
+                "datum": 1965
+              },
+              "y": {
+                "datum": 100
+              },
+              "text": {
+                "value": "100% = the poverty guideline for one person"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.pct == datum.peak"
+              },
+              {
+                "calculate": "round(datum.pct) + '% in ' + datum.yr",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "dy": -4,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "pct",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              },
+              {
+                "calculate": "round(datum.pct) + '% in ' + datum.yr",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": 0,
+              "dy": 18,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "pct",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "pay-and-guideline-dollars",
+      "title": "The poverty guideline for one person overtook full-time minimum-wage pay in 2025",
+      "description": "Dollars a year, not adjusted for inflation. The federal minimum wage has been $7.25 an hour since July 2009, while the guideline rises with prices.",
+      "resources": [
+        "minimum-wage-comparison"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "right": 60,
+          "left": 5,
+          "top": 5,
+          "bottom": 5
+        },
+        "autosize": {
+          "type": "fit-x",
+          "contains": "padding"
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "fold": [
+              "full_time_pay_usd",
+              "guideline_1_person_usd"
+            ],
+            "as": [
+              "m",
+              "raw"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.raw)",
+            "as": "usd"
+          },
+          {
+            "calculate": "datum.m == 'full_time_pay_usd' ? 'Full-time pay at the federal minimum wage' : 'Poverty guideline for one person'",
+            "as": "series"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1965,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "usd",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Dollars a year",
+                  "format": "$,.0f"
+                },
+                "scale": {
+                  "domainMin": 0
+                }
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Full-time pay at the federal minimum wage",
+                    "Poverty guideline for one person"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "labelLimit": 0,
+                  "symbolType": "stroke",
+                  "symbolStrokeWidth": 3
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "series",
+                  "title": "Series"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "usd",
+                  "title": "Dollars a year",
+                  "format": "$,.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "usd",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "usd",
+                "format": "$,.0f"
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Full-time pay at the federal minimum wage",
+                    "Poverty guideline for one person"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "labelLimit": 0,
+                  "symbolType": "stroke",
+                  "symbolStrokeWidth": 3
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
