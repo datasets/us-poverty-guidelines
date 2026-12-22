@@ -743,14 +743,14 @@ year,published,area,farm_status,household_size,guideline_usd,extra_person_usd,no
 1985,1985-03,Alaska,nonfarm,6,17810,2250,
 1985,1985-03,Alaska,nonfarm,7,20060,2250,
 1985,1985-03,Alaska,nonfarm,8,22310,2250,
-1985,1985-03,Hawaii,nonfarm,1,6040,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,2,8110,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,3,10180,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,4,12250,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,5,14320,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,6,16390,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,7,18460,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
-1985,1985-03,Hawaii,nonfarm,8,20530,2250,"Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure"
+1985,1985-03,Hawaii,nonfarm,1,6040,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,2,8110,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,3,10180,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,4,12250,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,5,14320,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,6,16390,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,7,18460,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
+1985,1985-03,Hawaii,nonfarm,8,20530,2070,Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)
 1986,1986-02,48 states and DC,nonfarm,1,5360,1880,
 1986,1986-02,48 states and DC,nonfarm,2,7240,1880,
 1986,1986-02,48 states and DC,nonfarm,3,9120,1880,
@@ -1327,30 +1327,30 @@ year,published,area,farm_status,household_size,guideline_usd,extra_person_usd,no
 2009,2009-01,Hawaii,nonfarm,6,33960,4300,
 2009,2009-01,Hawaii,nonfarm,7,38260,4300,
 2009,2009-01,Hawaii,nonfarm,8,42560,4300,
-2010,2010-01,48 states and DC,nonfarm,1,10830,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,2,14570,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,3,18310,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,4,22050,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,5,25790,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,6,29530,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,7,33270,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,48 states and DC,nonfarm,8,37010,3740,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,1,13530,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,2,18210,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,3,22890,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,4,27570,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,5,32250,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,6,36930,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,7,41610,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Alaska,nonfarm,8,46290,4680,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,1,12460,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,2,16760,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,3,21060,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,4,25360,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,5,29660,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,6,33960,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,7,38260,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
-2010,2010-01,Hawaii,nonfarm,8,42560,4300,Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010
+2010,2010-01,48 states and DC,nonfarm,1,10830,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,2,14570,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,3,18310,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,4,22050,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,5,25790,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,6,29530,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,7,33270,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,48 states and DC,nonfarm,8,37010,3740,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,1,13530,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,2,18210,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,3,22890,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,4,27570,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,5,32250,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,6,36930,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,7,41610,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Alaska,nonfarm,8,46290,4680,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,1,12460,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,2,16760,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,3,21060,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,4,25360,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,5,29660,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,6,33960,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,7,38260,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
+2010,2010-01,Hawaii,nonfarm,8,42560,4300,"Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding"
 2011,2011-01,48 states and DC,nonfarm,1,10890,3820,
 2011,2011-01,48 states and DC,nonfarm,2,14710,3820,
 2011,2011-01,48 states and DC,nonfarm,3,18530,3820,

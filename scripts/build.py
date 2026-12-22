@@ -31,18 +31,18 @@ SHEETS = {  # sheet name -> (area, farm status, first year)
 }
 HEADER = ["Date of Publication", "Year", "1 Person"] + [f"{n} Persons" for n in range(2, 9)] + ["$ For Each Additional Person (9+)"]
 
-# Two typing slips in the workbook, checked against the Federal Register notice the figure comes from.
+# Three slips in the workbook, checked against the Federal Register notice the figure comes from.
 # (area, farm status, year, column): (workbook value, Federal Register value, note)
 FIXES = {
     ("Hawaii", "nonfarm", 1975, 1): (2900, 2990, "HHS workbook has 2900; corrected to 2990 from the Federal Register of 9 July 1975 (page 28794)"),
+    ("Hawaii", "nonfarm", 1985, "extra"): (2250, 2070, "Extra-person amount: HHS workbook and the Federal Register table have 2250; corrected to 2070 from the note in the same notice of 8 March 1985 (page 9518)"),
     ("Hawaii", "nonfarm", 2016, "extra"): (4760, 4780, "Extra-person amount: HHS workbook has 4760; corrected to 4780 from the Federal Register of 25 January 2016 (page 4037)"),
 }
 # Oddities kept as published. (area, farm status, year): note
 NOTES = {
-    ("Hawaii", "nonfarm", 1985): "Extra-person amount of 2250 is what the Federal Register printed, but the steps between sizes are 2070; probably a misprint of the Alaska figure",
     ("Hawaii", "nonfarm", 1972): "HHS workbook dates this row January 1972, but the Federal Register of 12 January 1972 prints the 1971 figures; other areas' 1972 guidelines are dated October 1972",
     ("48 states and DC", "farm", 1970): "Same figures as 1969: the workbook lists the January 1970 issue, not the December 1970 revision",
-    **{(a, "nonfarm", 2010): "Congress kept the 2009 guidelines in force after prices fell; HHS confirmed them in the Federal Register of 3 August 2010" for a in ("48 states and DC", "Alaska", "Hawaii")},
+    **{(a, "nonfarm", 2010): "Congress kept the 2009 guidelines in force to 31 May 2010 after prices fell; HHS recalculated them in the Federal Register of 3 August 2010, with no change after rounding" for a in ("48 states and DC", "Alaska", "Hawaii")},
 }
 
 

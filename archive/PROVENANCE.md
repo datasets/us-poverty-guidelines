@@ -10,7 +10,7 @@ Federal Register pages used to check the workbook (page images made from the iss
 - `federal-register-1972-01-12-p444.jpg`: Shows the 1971 guidelines; https://www.govinfo.gov/content/pkg/FR-1972-01-12/pdf/FR-1972-01-12.pdf. SHA-256 01a0f3b475c0f5e40d7f4fda174f4433288ae185ae29be2c0761b1b26c6c8cb5.
 - `federal-register-1974-05-22-p17969.jpg`: Lists when each early guideline was issued; https://www.govinfo.gov/content/pkg/FR-1974-05-22/pdf/FR-1974-05-22.pdf. SHA-256 60e08b03d105b52aabf936ebc6f003f15c7e941930f63ac378d1d41901501a62.
 - `federal-register-1975-07-09-p28794.jpg`: Hawaii, one person, nonfarm: $2,990 (workbook: 2900); https://www.govinfo.gov/content/pkg/FR-1975-07-09/pdf/FR-1975-07-09.pdf. SHA-256 473257684cd952ecfb877c566a986056b518e2b604bf414842031db8fa37c981.
-- `federal-register-1985-03-08-p9518.jpg`: Hawaii extra-person amount printed as $2,250; https://www.govinfo.gov/content/pkg/FR-1985-03-08/pdf/FR-1985-03-08.pdf. SHA-256 b736f5a05e60f77d6887760c6b494e62ee7ea7dc58390c62de46fe6a5d43b56b.
+- `federal-register-1985-03-08-p9518.jpg`: Hawaii extra-person amount: the table prints $2,250, but the computation note gives $2,250 for Alaska and $2,070 for Hawaii, and the steps between sizes are $2,070 (workbook: 2250); https://www.govinfo.gov/content/pkg/FR-1985-03-08/pdf/FR-1985-03-08.pdf. SHA-256 b736f5a05e60f77d6887760c6b494e62ee7ea7dc58390c62de46fe6a5d43b56b.
 - `federal-register-2016-01-25-p4036.pdf`: Hawaii extra-person amount: $4,780 (workbook: 4760); https://www.govinfo.gov/content/pkg/FR-2016-01-25/pdf/2016-01450.pdf. SHA-256 71234d3672f77309089bc9a62db1f475d631c479edb14d289097279eab56d005.
 
 ## Terms
