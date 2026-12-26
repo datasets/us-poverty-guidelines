@@ -490,7 +490,8 @@
                   "orient": "top",
                   "labelLimit": 0,
                   "symbolType": "stroke",
-                  "symbolStrokeWidth": 3
+                  "symbolStrokeWidth": 3,
+                  "columns": 1
                 }
               },
               "tooltip": [
@@ -555,7 +556,8 @@
                   "orient": "top",
                   "labelLimit": 0,
                   "symbolType": "stroke",
-                  "symbolStrokeWidth": 3
+                  "symbolStrokeWidth": 3,
+                  "columns": 1
                 }
               }
             }
