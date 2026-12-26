@@ -398,10 +398,10 @@
         "width": "container",
         "height": 340,
         "padding": {
-          "right": 60,
           "left": 5,
           "top": 5,
-          "bottom": 5
+          "right": 8,
+          "bottom": 8
         },
         "autosize": {
           "type": "fit-x",
